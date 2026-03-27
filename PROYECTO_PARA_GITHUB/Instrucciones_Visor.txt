@@ -1,0 +1,15 @@
+¡Hola! Este es el Visor Geográfico del SITP finalizado.
+
+Para abrir esta aplicación web en cualquier computador y que no dé el "Error de CORS", es necesario iniciar el servidor local de Node.js que viene adjunto. 
+
+PASOS PARA VER EL MAPA:
+1. Asegúrate de tener Node.js instalado en tu computador. (Descargar desde: https://nodejs.org/)
+2. Abre la carpeta "backend" en tu editor de código o en una terminal (Símbolo del Sistema / PowerShell).
+3. Escribe y ejecuta el comando: 
+   node server.js
+   (Si te da un error de 'modulo no encontrado', corre primero 'npm install express cors')
+4. Espera a que diga "Servidor corriendo en http://localhost:3000"
+5. ¡LISTO! Abre tu navegador de Google Chrome, Edge o Firefox y entra a:
+   http://localhost:3000
+
+El mapa debería cargar automáticamente los datos de Suba en un espectacular diseño claro (Light Theme) 😎.
